@@ -1,0 +1,129 @@
+﻿ID_Encomenda,Mes,Cod_Concessionario,Concessionario,Regiao,Cidade,Cod_Modelo,Modelo,Segmento,Campanha,Unidades_Vendidas,PVP_Unitario_EUR,Desconto_Campanha_Pct,Stock_Concessionario,Motos_Demonstracao,Status_ERP,Faturacao_Bruta_EUR,Faturacao_Liquida_EUR,Alerta_Stock
+ENC-1001,2026-01,C01,MotoAveiro Center,Norte / Centro,Aveiro,M-125U,UrbanGlide 125,Scooter 125cc,Sem Campanha,4,3290,0.0,3,0,Faturado,13160,13160.0,Stock OK
+ENC-1002,2026-01,C01,MotoAveiro Center,Norte / Centro,Aveiro,M-300T,TourerX 300,Trail / Adventure,Sem Campanha,1,5490,0.0,5,1,Faturado,5490,5490.0,Stock OK
+ENC-1003,2026-01,C01,MotoAveiro Center,Norte / Centro,Aveiro,M-650N,StreetPulse 650,Naked,Sem Campanha,2,7690,0.0,2,1,Faturado,15380,15380.0,Repor Stock
+ENC-1004,2026-01,C01,MotoAveiro Center,Norte / Centro,Aveiro,M-900R,ApexGT 900,Sport Touring,Sem Campanha,2,10890,0.0,4,0,Faturado,21780,21780.0,Stock OK
+ENC-1005,2026-01,C02,Lisboa Riders,Grande Lisboa,Lisboa,M-125U,UrbanGlide 125,Scooter 125cc,Sem Campanha,2,3290,0.0,4,0,Faturado,6580,6580.0,Stock OK
+ENC-1006,2026-01,C02,Lisboa Riders,Grande Lisboa,Lisboa,M-650N,StreetPulse 650,Naked,Sem Campanha,2,7690,0.0,4,1,Faturado,15380,15380.0,Stock OK
+ENC-1007,2026-01,C02,Lisboa Riders,Grande Lisboa,Lisboa,M-900R,ApexGT 900,Sport Touring,Sem Campanha,1,10890,0.0,7,0,Faturado,10890,10890.0,Stock OK
+ENC-1008,2026-01,C03,Porto TwoWheels,Norte,Porto,M-125U,UrbanGlide 125,Scooter 125cc,Sem Campanha,6,3290,0.0,2,0,Faturado,19740,19740.0,Repor Stock
+ENC-1009,2026-01,C03,Porto TwoWheels,Norte,Porto,M-300T,TourerX 300,Trail / Adventure,Sem Campanha,4,5490,0.0,4,1,Faturado,21960,21960.0,Stock OK
+ENC-1010,2026-01,C03,Porto TwoWheels,Norte,Porto,M-650N,StreetPulse 650,Naked,Sem Campanha,1,7690,0.0,4,1,Faturado,7690,7690.0,Stock OK
+ENC-1011,2026-01,C03,Porto TwoWheels,Norte,Porto,M-900R,ApexGT 900,Sport Touring,Sem Campanha,1,10890,0.0,6,0,Faturado,10890,10890.0,Stock OK
+ENC-1012,2026-01,C04,Algarve MotoSport,Sul,Faro,M-125U,UrbanGlide 125,Scooter 125cc,Sem Campanha,3,3290,0.0,6,0,Faturado,9870,9870.0,Stock OK
+ENC-1013,2026-01,C04,Algarve MotoSport,Sul,Faro,M-300T,TourerX 300,Trail / Adventure,Sem Campanha,3,5490,0.0,2,0,Faturado,16470,16470.0,Repor Stock
+ENC-1014,2026-01,C04,Algarve MotoSport,Sul,Faro,M-650N,StreetPulse 650,Naked,Sem Campanha,3,7690,0.0,6,0,Faturado,23070,23070.0,Stock OK
+ENC-1015,2026-01,C05,Coimbra UrbanMoto,Centro,Coimbra,M-125U,UrbanGlide 125,Scooter 125cc,Sem Campanha,1,3290,0.0,8,0,Faturado,3290,3290.0,Stock OK
+ENC-1016,2026-01,C05,Coimbra UrbanMoto,Centro,Coimbra,M-300T,TourerX 300,Trail / Adventure,Sem Campanha,5,5490,0.0,5,1,Faturado,27450,27450.0,Stock OK
+ENC-1017,2026-01,C05,Coimbra UrbanMoto,Centro,Coimbra,M-650N,StreetPulse 650,Naked,Sem Campanha,1,7690,0.0,7,1,Faturado,7690,7690.0,Stock OK
+ENC-1018,2026-01,C05,Coimbra UrbanMoto,Centro,Coimbra,M-900R,ApexGT 900,Sport Touring,Sem Campanha,1,10890,0.0,8,0,Faturado,10890,10890.0,Stock OK
+ENC-1019,2026-01,C06,Braga SpeedZone,Norte,Braga,M-125U,UrbanGlide 125,Scooter 125cc,Sem Campanha,1,3290,0.0,3,0,Faturado,3290,3290.0,Stock OK
+ENC-1020,2026-01,C06,Braga SpeedZone,Norte,Braga,M-300T,TourerX 300,Trail / Adventure,Sem Campanha,3,5490,0.0,2,0,Faturado,16470,16470.0,Repor Stock
+ENC-1021,2026-01,C06,Braga SpeedZone,Norte,Braga,M-650N,StreetPulse 650,Naked,Sem Campanha,1,7690,0.0,7,0,Faturado,7690,7690.0,Stock OK
+ENC-1022,2026-01,C06,Braga SpeedZone,Norte,Braga,M-900R,ApexGT 900,Sport Touring,Sem Campanha,2,10890,0.0,7,0,Faturado,21780,21780.0,Stock OK
+ENC-1023,2026-02,C01,MotoAveiro Center,Norte / Centro,Aveiro,M-125U,UrbanGlide 125,Scooter 125cc,Campanha Primavera,5,3290,0.04,5,0,Faturado,16450,15792.0,Stock OK
+ENC-1024,2026-02,C01,MotoAveiro Center,Norte / Centro,Aveiro,M-300T,TourerX 300,Trail / Adventure,Campanha Primavera,4,5490,0.04,3,1,Faturado,21960,21081.6,Stock OK
+ENC-1025,2026-02,C01,MotoAveiro Center,Norte / Centro,Aveiro,M-650N,StreetPulse 650,Naked,Campanha Primavera,2,7690,0.04,5,1,Faturado,15380,14764.8,Stock OK
+ENC-1026,2026-02,C02,Lisboa Riders,Grande Lisboa,Lisboa,M-125U,UrbanGlide 125,Scooter 125cc,Campanha Primavera,4,3290,0.04,7,0,Faturado,13160,12633.6,Stock OK
+ENC-1027,2026-02,C02,Lisboa Riders,Grande Lisboa,Lisboa,M-300T,TourerX 300,Trail / Adventure,Campanha Primavera,2,5490,0.04,8,1,Faturado,10980,10540.8,Stock OK
+ENC-1028,2026-02,C02,Lisboa Riders,Grande Lisboa,Lisboa,M-650N,StreetPulse 650,Naked,Campanha Primavera,4,7690,0.04,5,1,Faturado,30760,29529.6,Stock OK
+ENC-1029,2026-02,C02,Lisboa Riders,Grande Lisboa,Lisboa,M-900R,ApexGT 900,Sport Touring,Campanha Primavera,2,10890,0.04,6,0,Faturado,21780,20908.8,Stock OK
+ENC-1030,2026-02,C03,Porto TwoWheels,Norte,Porto,M-125U,UrbanGlide 125,Scooter 125cc,Campanha Primavera,3,3290,0.04,6,0,Faturado,9870,9475.199999999999,Stock OK
+ENC-1031,2026-02,C03,Porto TwoWheels,Norte,Porto,M-300T,TourerX 300,Trail / Adventure,Campanha Primavera,1,5490,0.04,6,1,Faturado,5490,5270.4,Stock OK
+ENC-1032,2026-02,C03,Porto TwoWheels,Norte,Porto,M-900R,ApexGT 900,Sport Touring,Campanha Primavera,1,10890,0.04,6,0,Faturado,10890,10454.4,Stock OK
+ENC-1033,2026-02,C04,Algarve MotoSport,Sul,Faro,M-125U,UrbanGlide 125,Scooter 125cc,Campanha Primavera,3,3290,0.04,4,0,Faturado,9870,9475.199999999999,Stock OK
+ENC-1034,2026-02,C04,Algarve MotoSport,Sul,Faro,M-300T,TourerX 300,Trail / Adventure,Campanha Primavera,1,5490,0.04,8,0,Faturado,5490,5270.4,Stock OK
+ENC-1035,2026-02,C04,Algarve MotoSport,Sul,Faro,M-650N,StreetPulse 650,Naked,Campanha Primavera,2,7690,0.04,1,0,Faturado,15380,14764.8,Repor Stock
+ENC-1036,2026-02,C05,Coimbra UrbanMoto,Centro,Coimbra,M-125U,UrbanGlide 125,Scooter 125cc,Campanha Primavera,3,3290,0.04,8,0,Faturado,9870,9475.199999999999,Stock OK
+ENC-1037,2026-02,C05,Coimbra UrbanMoto,Centro,Coimbra,M-650N,StreetPulse 650,Naked,Campanha Primavera,2,7690,0.04,5,1,Faturado,15380,14764.8,Stock OK
+ENC-1038,2026-02,C05,Coimbra UrbanMoto,Centro,Coimbra,M-900R,ApexGT 900,Sport Touring,Campanha Primavera,1,10890,0.04,6,0,Faturado,10890,10454.4,Stock OK
+ENC-1039,2026-02,C06,Braga SpeedZone,Norte,Braga,M-125U,UrbanGlide 125,Scooter 125cc,Campanha Primavera,3,3290,0.04,4,0,Faturado,9870,9475.199999999999,Stock OK
+ENC-1040,2026-02,C06,Braga SpeedZone,Norte,Braga,M-300T,TourerX 300,Trail / Adventure,Campanha Primavera,1,5490,0.04,1,0,Faturado,5490,5270.4,Repor Stock
+ENC-1041,2026-02,C06,Braga SpeedZone,Norte,Braga,M-650N,StreetPulse 650,Naked,Campanha Primavera,3,7690,0.04,3,0,Faturado,23070,22147.2,Stock OK
+ENC-1042,2026-02,C06,Braga SpeedZone,Norte,Braga,M-900R,ApexGT 900,Sport Touring,Campanha Primavera,2,10890,0.04,3,0,Faturado,21780,20908.8,Stock OK
+ENC-1043,2026-03,C01,MotoAveiro Center,Norte / Centro,Aveiro,M-125U,UrbanGlide 125,Scooter 125cc,Campanha Primavera,1,3290,0.04,4,0,Faturado,3290,3158.4,Stock OK
+ENC-1044,2026-03,C01,MotoAveiro Center,Norte / Centro,Aveiro,M-300T,TourerX 300,Trail / Adventure,Campanha Primavera,2,5490,0.04,7,1,Faturado,10980,10540.8,Stock OK
+ENC-1045,2026-03,C01,MotoAveiro Center,Norte / Centro,Aveiro,M-650N,StreetPulse 650,Naked,Campanha Primavera,2,7690,0.04,1,1,Faturado,15380,14764.8,Repor Stock
+ENC-1046,2026-03,C01,MotoAveiro Center,Norte / Centro,Aveiro,M-900R,ApexGT 900,Sport Touring,Campanha Primavera,1,10890,0.04,8,0,Faturado,10890,10454.4,Stock OK
+ENC-1047,2026-03,C02,Lisboa Riders,Grande Lisboa,Lisboa,M-125U,UrbanGlide 125,Scooter 125cc,Campanha Primavera,2,3290,0.04,7,0,Faturado,6580,6316.8,Stock OK
+ENC-1048,2026-03,C02,Lisboa Riders,Grande Lisboa,Lisboa,M-300T,TourerX 300,Trail / Adventure,Campanha Primavera,3,5490,0.04,8,1,Faturado,16470,15811.199999999999,Stock OK
+ENC-1049,2026-03,C02,Lisboa Riders,Grande Lisboa,Lisboa,M-650N,StreetPulse 650,Naked,Campanha Primavera,2,7690,0.04,8,1,Faturado,15380,14764.8,Stock OK
+ENC-1050,2026-03,C02,Lisboa Riders,Grande Lisboa,Lisboa,M-900R,ApexGT 900,Sport Touring,Campanha Primavera,3,10890,0.04,1,0,Faturado,32670,31363.199999999997,Repor Stock
+ENC-1051,2026-03,C03,Porto TwoWheels,Norte,Porto,M-125U,UrbanGlide 125,Scooter 125cc,Campanha Primavera,6,3290,0.04,8,0,Faturado,19740,18950.399999999998,Stock OK
+ENC-1052,2026-03,C03,Porto TwoWheels,Norte,Porto,M-300T,TourerX 300,Trail / Adventure,Campanha Primavera,6,5490,0.04,6,1,Faturado,32940,31622.399999999998,Stock OK
+ENC-1053,2026-03,C03,Porto TwoWheels,Norte,Porto,M-650N,StreetPulse 650,Naked,Campanha Primavera,3,7690,0.04,1,1,Faturado,23070,22147.2,Repor Stock
+ENC-1054,2026-03,C04,Algarve MotoSport,Sul,Faro,M-125U,UrbanGlide 125,Scooter 125cc,Campanha Primavera,3,3290,0.04,3,0,Faturado,9870,9475.199999999999,Stock OK
+ENC-1055,2026-03,C04,Algarve MotoSport,Sul,Faro,M-300T,TourerX 300,Trail / Adventure,Campanha Primavera,2,5490,0.04,3,0,Faturado,10980,10540.8,Stock OK
+ENC-1056,2026-03,C04,Algarve MotoSport,Sul,Faro,M-650N,StreetPulse 650,Naked,Campanha Primavera,2,7690,0.04,6,0,Faturado,15380,14764.8,Stock OK
+ENC-1057,2026-03,C04,Algarve MotoSport,Sul,Faro,M-900R,ApexGT 900,Sport Touring,Campanha Primavera,2,10890,0.04,2,0,Faturado,21780,20908.8,Repor Stock
+ENC-1058,2026-03,C05,Coimbra UrbanMoto,Centro,Coimbra,M-125U,UrbanGlide 125,Scooter 125cc,Campanha Primavera,5,3290,0.04,4,0,Faturado,16450,15792.0,Stock OK
+ENC-1059,2026-03,C05,Coimbra UrbanMoto,Centro,Coimbra,M-650N,StreetPulse 650,Naked,Campanha Primavera,1,7690,0.04,4,1,Faturado,7690,7382.4,Stock OK
+ENC-1060,2026-03,C05,Coimbra UrbanMoto,Centro,Coimbra,M-900R,ApexGT 900,Sport Touring,Campanha Primavera,1,10890,0.04,6,0,Faturado,10890,10454.4,Stock OK
+ENC-1061,2026-03,C06,Braga SpeedZone,Norte,Braga,M-125U,UrbanGlide 125,Scooter 125cc,Campanha Primavera,1,3290,0.04,8,0,Faturado,3290,3158.4,Stock OK
+ENC-1062,2026-03,C06,Braga SpeedZone,Norte,Braga,M-300T,TourerX 300,Trail / Adventure,Campanha Primavera,4,5490,0.04,5,0,Faturado,21960,21081.6,Stock OK
+ENC-1063,2026-03,C06,Braga SpeedZone,Norte,Braga,M-650N,StreetPulse 650,Naked,Campanha Primavera,2,7690,0.04,8,0,Faturado,15380,14764.8,Stock OK
+ENC-1064,2026-03,C06,Braga SpeedZone,Norte,Braga,M-900R,ApexGT 900,Sport Touring,Campanha Primavera,1,10890,0.04,6,0,Faturado,10890,10454.4,Stock OK
+ENC-1065,2026-04,C01,MotoAveiro Center,Norte / Centro,Aveiro,M-125U,UrbanGlide 125,Scooter 125cc,Bónus Retoma,5,3290,0.05,3,0,Faturado,16450,15627.5,Stock OK
+ENC-1066,2026-04,C01,MotoAveiro Center,Norte / Centro,Aveiro,M-300T,TourerX 300,Trail / Adventure,Bónus Retoma,3,5490,0.05,6,1,Faturado,16470,15646.5,Stock OK
+ENC-1067,2026-04,C01,MotoAveiro Center,Norte / Centro,Aveiro,M-650N,StreetPulse 650,Naked,Bónus Retoma,1,7690,0.05,7,1,Faturado,7690,7305.5,Stock OK
+ENC-1068,2026-04,C01,MotoAveiro Center,Norte / Centro,Aveiro,M-900R,ApexGT 900,Sport Touring,Bónus Retoma,1,10890,0.05,8,0,Faturado,10890,10345.5,Stock OK
+ENC-1069,2026-04,C02,Lisboa Riders,Grande Lisboa,Lisboa,M-125U,UrbanGlide 125,Scooter 125cc,Bónus Retoma,9,3290,0.05,2,0,Faturado,29610,28129.5,Repor Stock
+ENC-1070,2026-04,C02,Lisboa Riders,Grande Lisboa,Lisboa,M-300T,TourerX 300,Trail / Adventure,Bónus Retoma,3,5490,0.05,6,1,Faturado,16470,15646.5,Stock OK
+ENC-1071,2026-04,C02,Lisboa Riders,Grande Lisboa,Lisboa,M-650N,StreetPulse 650,Naked,Bónus Retoma,2,7690,0.05,4,1,Faturado,15380,14611.0,Stock OK
+ENC-1072,2026-04,C03,Porto TwoWheels,Norte,Porto,M-125U,UrbanGlide 125,Scooter 125cc,Bónus Retoma,4,3290,0.05,4,0,Faturado,13160,12502.0,Stock OK
+ENC-1073,2026-04,C03,Porto TwoWheels,Norte,Porto,M-300T,TourerX 300,Trail / Adventure,Bónus Retoma,2,5490,0.05,4,1,Faturado,10980,10431.0,Stock OK
+ENC-1074,2026-04,C03,Porto TwoWheels,Norte,Porto,M-650N,StreetPulse 650,Naked,Bónus Retoma,2,7690,0.05,8,1,Faturado,15380,14611.0,Stock OK
+ENC-1075,2026-04,C03,Porto TwoWheels,Norte,Porto,M-900R,ApexGT 900,Sport Touring,Bónus Retoma,2,10890,0.05,1,0,Faturado,21780,20691.0,Repor Stock
+ENC-1076,2026-04,C04,Algarve MotoSport,Sul,Faro,M-125U,UrbanGlide 125,Scooter 125cc,Bónus Retoma,4,3290,0.05,6,0,Faturado,13160,12502.0,Stock OK
+ENC-1077,2026-04,C04,Algarve MotoSport,Sul,Faro,M-300T,TourerX 300,Trail / Adventure,Bónus Retoma,3,5490,0.05,1,0,Faturado,16470,15646.5,Repor Stock
+ENC-1078,2026-04,C04,Algarve MotoSport,Sul,Faro,M-650N,StreetPulse 650,Naked,Bónus Retoma,1,7690,0.05,6,0,Faturado,7690,7305.5,Stock OK
+ENC-1079,2026-04,C04,Algarve MotoSport,Sul,Faro,M-900R,ApexGT 900,Sport Touring,Bónus Retoma,2,10890,0.05,8,0,Faturado,21780,20691.0,Stock OK
+ENC-1080,2026-04,C05,Coimbra UrbanMoto,Centro,Coimbra,M-125U,UrbanGlide 125,Scooter 125cc,Bónus Retoma,4,3290,0.05,2,0,Faturado,13160,12502.0,Repor Stock
+ENC-1081,2026-04,C05,Coimbra UrbanMoto,Centro,Coimbra,M-300T,TourerX 300,Trail / Adventure,Bónus Retoma,2,5490,0.05,6,1,Faturado,10980,10431.0,Stock OK
+ENC-1082,2026-04,C06,Braga SpeedZone,Norte,Braga,M-125U,UrbanGlide 125,Scooter 125cc,Bónus Retoma,3,3290,0.05,2,0,Faturado,9870,9376.5,Repor Stock
+ENC-1083,2026-04,C06,Braga SpeedZone,Norte,Braga,M-300T,TourerX 300,Trail / Adventure,Bónus Retoma,2,5490,0.05,6,0,Faturado,10980,10431.0,Stock OK
+ENC-1084,2026-04,C06,Braga SpeedZone,Norte,Braga,M-650N,StreetPulse 650,Naked,Bónus Retoma,1,7690,0.05,6,0,Faturado,7690,7305.5,Stock OK
+ENC-1085,2026-04,C06,Braga SpeedZone,Norte,Braga,M-900R,ApexGT 900,Sport Touring,Bónus Retoma,1,10890,0.05,7,0,Faturado,10890,10345.5,Stock OK
+ENC-1086,2026-05,C01,MotoAveiro Center,Norte / Centro,Aveiro,M-125U,UrbanGlide 125,Scooter 125cc,Campanha Verão,1,3290,0.03,8,0,Faturado,3290,3191.2999999999997,Stock OK
+ENC-1087,2026-05,C01,MotoAveiro Center,Norte / Centro,Aveiro,M-300T,TourerX 300,Trail / Adventure,Campanha Verão,3,5490,0.03,7,1,Faturado,16470,15975.9,Stock OK
+ENC-1088,2026-05,C01,MotoAveiro Center,Norte / Centro,Aveiro,M-650N,StreetPulse 650,Naked,Campanha Verão,6,7690,0.03,5,1,Faturado,46140,44755.799999999996,Stock OK
+ENC-1089,2026-05,C01,MotoAveiro Center,Norte / Centro,Aveiro,M-900R,ApexGT 900,Sport Touring,Campanha Verão,2,10890,0.03,1,0,Faturado,21780,21126.6,Repor Stock
+ENC-1090,2026-05,C02,Lisboa Riders,Grande Lisboa,Lisboa,M-125U,UrbanGlide 125,Scooter 125cc,Campanha Verão,3,3290,0.03,6,0,Faturado,9870,9573.9,Stock OK
+ENC-1091,2026-05,C02,Lisboa Riders,Grande Lisboa,Lisboa,M-650N,StreetPulse 650,Naked,Campanha Verão,1,7690,0.03,1,1,Faturado,7690,7459.3,Repor Stock
+ENC-1092,2026-05,C02,Lisboa Riders,Grande Lisboa,Lisboa,M-900R,ApexGT 900,Sport Touring,Campanha Verão,2,10890,0.03,6,0,Faturado,21780,21126.6,Stock OK
+ENC-1093,2026-05,C03,Porto TwoWheels,Norte,Porto,M-125U,UrbanGlide 125,Scooter 125cc,Campanha Verão,4,3290,0.03,5,0,Faturado,13160,12765.199999999999,Stock OK
+ENC-1094,2026-05,C03,Porto TwoWheels,Norte,Porto,M-650N,StreetPulse 650,Naked,Campanha Verão,4,7690,0.03,3,1,Faturado,30760,29837.2,Stock OK
+ENC-1095,2026-05,C03,Porto TwoWheels,Norte,Porto,M-900R,ApexGT 900,Sport Touring,Campanha Verão,2,10890,0.03,7,0,Faturado,21780,21126.6,Stock OK
+ENC-1096,2026-05,C04,Algarve MotoSport,Sul,Faro,M-125U,UrbanGlide 125,Scooter 125cc,Campanha Verão,6,3290,0.03,6,0,Faturado,19740,19147.8,Stock OK
+ENC-1097,2026-05,C04,Algarve MotoSport,Sul,Faro,M-300T,TourerX 300,Trail / Adventure,Campanha Verão,5,5490,0.03,4,0,Faturado,27450,26626.5,Stock OK
+ENC-1098,2026-05,C04,Algarve MotoSport,Sul,Faro,M-650N,StreetPulse 650,Naked,Campanha Verão,5,7690,0.03,2,0,Faturado,38450,37296.5,Repor Stock
+ENC-1099,2026-05,C04,Algarve MotoSport,Sul,Faro,M-900R,ApexGT 900,Sport Touring,Campanha Verão,2,10890,0.03,1,0,Faturado,21780,21126.6,Repor Stock
+ENC-1100,2026-05,C05,Coimbra UrbanMoto,Centro,Coimbra,M-125U,UrbanGlide 125,Scooter 125cc,Campanha Verão,4,3290,0.03,5,0,Faturado,13160,12765.199999999999,Stock OK
+ENC-1101,2026-05,C05,Coimbra UrbanMoto,Centro,Coimbra,M-300T,TourerX 300,Trail / Adventure,Campanha Verão,1,5490,0.03,7,1,Faturado,5490,5325.3,Stock OK
+ENC-1102,2026-05,C05,Coimbra UrbanMoto,Centro,Coimbra,M-900R,ApexGT 900,Sport Touring,Campanha Verão,4,10890,0.03,2,0,Faturado,43560,42253.2,Repor Stock
+ENC-1103,2026-05,C06,Braga SpeedZone,Norte,Braga,M-125U,UrbanGlide 125,Scooter 125cc,Campanha Verão,2,3290,0.03,5,0,Faturado,6580,6382.599999999999,Stock OK
+ENC-1104,2026-05,C06,Braga SpeedZone,Norte,Braga,M-300T,TourerX 300,Trail / Adventure,Campanha Verão,3,5490,0.03,5,0,Faturado,16470,15975.9,Stock OK
+ENC-1105,2026-05,C06,Braga SpeedZone,Norte,Braga,M-900R,ApexGT 900,Sport Touring,Campanha Verão,2,10890,0.03,4,0,Faturado,21780,21126.6,Stock OK
+ENC-1106,2026-06,C01,MotoAveiro Center,Norte / Centro,Aveiro,M-125U,UrbanGlide 125,Scooter 125cc,Sem Campanha,6,3290,0.0,7,0,Faturado,19740,19740.0,Stock OK
+ENC-1107,2026-06,C01,MotoAveiro Center,Norte / Centro,Aveiro,M-300T,TourerX 300,Trail / Adventure,Sem Campanha,3,5490,0.0,4,1,Faturado,16470,16470.0,Stock OK
+ENC-1108,2026-06,C01,MotoAveiro Center,Norte / Centro,Aveiro,M-650N,StreetPulse 650,Naked,Sem Campanha,5,7690,0.0,1,1,Faturado,38450,38450.0,Repor Stock
+ENC-1109,2026-06,C01,MotoAveiro Center,Norte / Centro,Aveiro,M-900R,ApexGT 900,Sport Touring,Sem Campanha,2,10890,0.0,6,0,Faturado,21780,21780.0,Stock OK
+ENC-1110,2026-06,C02,Lisboa Riders,Grande Lisboa,Lisboa,M-125U,UrbanGlide 125,Scooter 125cc,Sem Campanha,3,3290,0.0,5,0,Em Trânsito,9870,9870.0,Stock OK
+ENC-1111,2026-06,C02,Lisboa Riders,Grande Lisboa,Lisboa,M-300T,TourerX 300,Trail / Adventure,Sem Campanha,3,5490,0.0,1,1,Faturado,16470,16470.0,Repor Stock
+ENC-1112,2026-06,C02,Lisboa Riders,Grande Lisboa,Lisboa,M-650N,StreetPulse 650,Naked,Sem Campanha,3,7690,0.0,7,1,Faturado,23070,23070.0,Stock OK
+ENC-1113,2026-06,C02,Lisboa Riders,Grande Lisboa,Lisboa,M-900R,ApexGT 900,Sport Touring,Sem Campanha,3,10890,0.0,4,0,Faturado,32670,32670.0,Stock OK
+ENC-1114,2026-06,C03,Porto TwoWheels,Norte,Porto,M-125U,UrbanGlide 125,Scooter 125cc,Sem Campanha,3,3290,0.0,4,0,Faturado,9870,9870.0,Stock OK
+ENC-1115,2026-06,C03,Porto TwoWheels,Norte,Porto,M-300T,TourerX 300,Trail / Adventure,Sem Campanha,7,5490,0.0,6,1,Faturado,38430,38430.0,Stock OK
+ENC-1116,2026-06,C03,Porto TwoWheels,Norte,Porto,M-650N,StreetPulse 650,Naked,Sem Campanha,4,7690,0.0,6,1,Em Trânsito,30760,30760.0,Stock OK
+ENC-1117,2026-06,C04,Algarve MotoSport,Sul,Faro,M-125U,UrbanGlide 125,Scooter 125cc,Sem Campanha,1,3290,0.0,1,0,Faturado,3290,3290.0,Repor Stock
+ENC-1118,2026-06,C04,Algarve MotoSport,Sul,Faro,M-300T,TourerX 300,Trail / Adventure,Sem Campanha,6,5490,0.0,1,0,Faturado,32940,32940.0,Repor Stock
+ENC-1119,2026-06,C04,Algarve MotoSport,Sul,Faro,M-650N,StreetPulse 650,Naked,Sem Campanha,1,7690,0.0,6,0,Faturado,7690,7690.0,Stock OK
+ENC-1120,2026-06,C04,Algarve MotoSport,Sul,Faro,M-900R,ApexGT 900,Sport Touring,Sem Campanha,3,10890,0.0,5,0,Em Trânsito,32670,32670.0,Stock OK
+ENC-1121,2026-06,C05,Coimbra UrbanMoto,Centro,Coimbra,M-125U,UrbanGlide 125,Scooter 125cc,Sem Campanha,5,3290,0.0,6,0,Em Trânsito,16450,16450.0,Stock OK
+ENC-1122,2026-06,C05,Coimbra UrbanMoto,Centro,Coimbra,M-300T,TourerX 300,Trail / Adventure,Sem Campanha,2,5490,0.0,7,1,Faturado,10980,10980.0,Stock OK
+ENC-1123,2026-06,C05,Coimbra UrbanMoto,Centro,Coimbra,M-650N,StreetPulse 650,Naked,Sem Campanha,5,7690,0.0,6,1,Faturado,38450,38450.0,Stock OK
+ENC-1124,2026-06,C05,Coimbra UrbanMoto,Centro,Coimbra,M-900R,ApexGT 900,Sport Touring,Sem Campanha,2,10890,0.0,5,0,Faturado,21780,21780.0,Stock OK
+ENC-1125,2026-06,C06,Braga SpeedZone,Norte,Braga,M-125U,UrbanGlide 125,Scooter 125cc,Sem Campanha,3,3290,0.0,6,0,Faturado,9870,9870.0,Stock OK
+ENC-1126,2026-06,C06,Braga SpeedZone,Norte,Braga,M-300T,TourerX 300,Trail / Adventure,Sem Campanha,2,5490,0.0,2,0,Faturado,10980,10980.0,Repor Stock
+ENC-1127,2026-06,C06,Braga SpeedZone,Norte,Braga,M-650N,StreetPulse 650,Naked,Sem Campanha,6,7690,0.0,8,0,Faturado,46140,46140.0,Stock OK
+ENC-1128,2026-06,C06,Braga SpeedZone,Norte,Braga,M-900R,ApexGT 900,Sport Touring,Sem Campanha,1,10890,0.0,5,0,Em Trânsito,10890,10890.0,Stock OK

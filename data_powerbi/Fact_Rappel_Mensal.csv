@@ -1,0 +1,37 @@
+﻿Mes,Cod_Concessionario,Concessionario,Regiao,Objetivo_Unidades,Meta_Motos_Demo,Vendas_Realizadas,Faturacao_Liquida_EUR,Motos_Demo_Ativas,Pct_Atingimento,Escalao_Rappel,Taxa_Rappel_Pct,Valor_Rappel_EUR,Bonus_Demo_EUR
+2026-01,C01,MotoAveiro Center,Norte / Centro,32,2,9,55810.0,2,0.28125,Sem Rappel,0.0,0.0,250.0
+2026-01,C02,Lisboa Riders,Grande Lisboa,42,2,5,32850.0,1,0.11904761904761904,Sem Rappel,0.0,0.0,0.0
+2026-01,C03,Porto TwoWheels,Norte,42,2,12,60280.0,2,0.2857142857142857,Sem Rappel,0.0,0.0,250.0
+2026-01,C04,Algarve MotoSport,Sul,26,1,9,49410.0,0,0.34615384615384615,Sem Rappel,0.0,0.0,0.0
+2026-01,C05,Coimbra UrbanMoto,Centro,26,2,8,49320.0,2,0.3076923076923077,Sem Rappel,0.0,0.0,250.0
+2026-01,C06,Braga SpeedZone,Norte,26,1,7,49230.0,0,0.2692307692307692,Sem Rappel,0.0,0.0,0.0
+2026-02,C01,MotoAveiro Center,Norte / Centro,34,2,11,51638.399999999994,2,0.3235294117647059,Sem Rappel,0.0,0.0,250.0
+2026-02,C02,Lisboa Riders,Grande Lisboa,44,2,12,73612.8,2,0.2727272727272727,Sem Rappel,0.0,0.0,250.0
+2026-02,C03,Porto TwoWheels,Norte,44,2,5,25200.0,1,0.11363636363636363,Sem Rappel,0.0,0.0,0.0
+2026-02,C04,Algarve MotoSport,Sul,27,1,6,29510.399999999998,0,0.2222222222222222,Sem Rappel,0.0,0.0,0.0
+2026-02,C05,Coimbra UrbanMoto,Centro,27,2,6,34694.399999999994,1,0.2222222222222222,Sem Rappel,0.0,0.0,0.0
+2026-02,C06,Braga SpeedZone,Norte,27,1,9,57801.6,0,0.3333333333333333,Sem Rappel,0.0,0.0,0.0
+2026-03,C01,MotoAveiro Center,Norte / Centro,35,2,6,38918.399999999994,2,0.17142857142857143,Sem Rappel,0.0,0.0,250.0
+2026-03,C02,Lisboa Riders,Grande Lisboa,46,2,10,68256.0,2,0.21739130434782608,Sem Rappel,0.0,0.0,250.0
+2026-03,C03,Porto TwoWheels,Norte,46,2,15,72720.0,2,0.32608695652173914,Sem Rappel,0.0,0.0,250.0
+2026-03,C04,Algarve MotoSport,Sul,29,1,9,55689.6,0,0.3103448275862069,Sem Rappel,0.0,0.0,0.0
+2026-03,C05,Coimbra UrbanMoto,Centro,29,2,7,33628.8,1,0.2413793103448276,Sem Rappel,0.0,0.0,0.0
+2026-03,C06,Braga SpeedZone,Norte,29,1,8,49459.2,0,0.27586206896551724,Sem Rappel,0.0,0.0,0.0
+2026-04,C01,MotoAveiro Center,Norte / Centro,37,2,10,48925.0,2,0.2702702702702703,Sem Rappel,0.0,0.0,250.0
+2026-04,C02,Lisboa Riders,Grande Lisboa,48,2,14,58387.0,2,0.2916666666666667,Sem Rappel,0.0,0.0,250.0
+2026-04,C03,Porto TwoWheels,Norte,48,2,10,58235.0,2,0.20833333333333334,Sem Rappel,0.0,0.0,250.0
+2026-04,C04,Algarve MotoSport,Sul,30,1,10,56145.0,0,0.3333333333333333,Sem Rappel,0.0,0.0,0.0
+2026-04,C05,Coimbra UrbanMoto,Centro,30,2,6,22933.0,1,0.2,Sem Rappel,0.0,0.0,0.0
+2026-04,C06,Braga SpeedZone,Norte,30,1,7,37458.5,0,0.23333333333333334,Sem Rappel,0.0,0.0,0.0
+2026-05,C01,MotoAveiro Center,Norte / Centro,38,2,12,85049.59999999999,2,0.3157894736842105,Sem Rappel,0.0,0.0,250.0
+2026-05,C02,Lisboa Riders,Grande Lisboa,50,2,6,38159.8,1,0.12,Sem Rappel,0.0,0.0,0.0
+2026-05,C03,Porto TwoWheels,Norte,50,2,10,63729.0,1,0.2,Sem Rappel,0.0,0.0,0.0
+2026-05,C04,Algarve MotoSport,Sul,31,1,18,104197.4,0,0.5806451612903226,Sem Rappel,0.0,0.0,0.0
+2026-05,C05,Coimbra UrbanMoto,Centro,31,2,9,60343.7,1,0.2903225806451613,Sem Rappel,0.0,0.0,0.0
+2026-05,C06,Braga SpeedZone,Norte,31,1,7,43485.1,0,0.22580645161290322,Sem Rappel,0.0,0.0,0.0
+2026-06,C01,MotoAveiro Center,Norte / Centro,40,2,16,96440.0,2,0.4,Sem Rappel,0.0,0.0,250.0
+2026-06,C02,Lisboa Riders,Grande Lisboa,52,2,12,82080.0,2,0.23076923076923078,Sem Rappel,0.0,0.0,250.0
+2026-06,C03,Porto TwoWheels,Norte,52,2,14,79060.0,2,0.2692307692307692,Sem Rappel,0.0,0.0,250.0
+2026-06,C04,Algarve MotoSport,Sul,32,1,11,76590.0,0,0.34375,Sem Rappel,0.0,0.0,0.0
+2026-06,C05,Coimbra UrbanMoto,Centro,32,2,14,87660.0,2,0.4375,Sem Rappel,0.0,0.0,250.0
+2026-06,C06,Braga SpeedZone,Norte,32,1,12,77880.0,0,0.375,Sem Rappel,0.0,0.0,0.0
